@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Modelos descargados (pesados)
+*.pt
+*.onnx
+
+# Logs
+logs/
+
+# Archivos de sistema
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# Variables de entorno
+.env
